@@ -1,0 +1,90 @@
+# depslib dependency file v1.0
+1766093350 source:h:\c++\httpclientv3\main.cpp
+	<iostream>
+	"clihttp.h"
+
+1766008221 h:\c++\httpclientv3\clihttp.h
+	"cli.h"
+	"httpclient.h"
+
+1761660142 h:\c++\httpclientv3\cli.h
+	<string>
+
+1766103958 h:\c++\httpclientv3\httpclient.h
+	"tcpclient.h"
+	<string>
+
+1761659992 h:\c++\httpclientv3\tcpclient.h
+	"tcpsocket.h"
+
+1761659898 h:\c++\httpclientv3\tcpsocket.h
+	"socket.h"
+
+1761659854 h:\c++\httpclientv3\socket.h
+	<string>
+	<exception>
+
+1763348710 h:\c++\httpclientv3\response.h
+	<string>
+
+1761758370 source:h:\c++\httpclientv3\account.cpp
+	"Account.h"
+
+1761727574 h:\c++\httpclientv3\account.h
+	<string>
+
+1761660162 source:h:\c++\httpclientv3\cli.cpp
+	<iostream>
+	<sstream>
+	"cli.h"
+
+1763348682 source:h:\c++\httpclientv3\response.cpp
+	"Response.h"
+
+1761659872 source:h:\c++\httpclientv3\socket.cpp
+	"socket.h"
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	<errno.h>
+
+1763338446 source:h:\c++\httpclientv3\tcpclient.cpp
+	"tcpclient.h"
+	<iostream>
+	<fstream>
+
+1761659960 source:h:\c++\httpclientv3\tcpsocket.cpp
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<netdb.h>
+	<arpa/inet.h>
+	<unistd.h>
+	<netinet/in.h>
+	<cstring>
+	<errno.h>
+	"tcpsocket.h"
+
+1766093360 source:h:\c++\httpclientv3\httpclient.cpp
+	"httpclient.h"
+	<iostream>
+	<sstream>
+	<cstring>
+	"color.h"
+
+1765960807 h:\c++\httpclientv3\color.h
+
+1766035170 source:h:\c++\httpclientv3\clihttp.cpp
+	<iostream>
+	"clihttp.h"
+	"color.h"
+	<cstring>
+	<string>
+
